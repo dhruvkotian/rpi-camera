@@ -1,0 +1,12 @@
+[Unit]
+Description= Camera Auto Preview
+After=network.target
+
+[Service]
+ExecStart=/home/dhruvk/camera/read-gpio.sh
+Restart=always
+User=dhruvk
+WorkingDirectory=/home/dhruvk/camera
+
+[Install]
+WantedBy=multi-user.target
